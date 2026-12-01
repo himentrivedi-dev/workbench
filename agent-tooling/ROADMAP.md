@@ -10,7 +10,7 @@ The phases are an adoption sequence, not a requirement to build everything befor
 |---|---|---|---|
 | First-principles problem solving | `../.claude/skills/first-principles/SKILL.md` | Clear problem framing and challenged assumptions | 1 |
 | Technical writing | `../.claude/skills/technical-writing/SKILL.md` | Clear, accurate, audience-aware documents | 1 |
-| Technical review | `../.claude/skills/technical-review/SKILL.md` | Two-axis PR review: specification compliance and engineering quality | 1 |
+| Technical review | `../.claude/skills/technical-review/SKILL.md` | Two-axis PR review: specification compliance and engineering quality | 1 |\n| Production readiness review | `../.claude/skills/production-readiness-review/SKILL.md` | Autonomous evidence-led PR/release assessment with human approval gate | 4 |
 | Leadership communication | `../.claude/skills/leadership-communication/SKILL.md` | Decision-oriented updates for stakeholders | 1 |
 | Requirements engineering | `../.claude/skills/requirements-engineering/SKILL.md` | Testable requirements and traceability | 2 |
 | Architecture design | `../.claude/skills/architecture-design/SKILL.md` | Alternatives, boundaries, trade-offs, decisions | 2 |

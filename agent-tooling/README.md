@@ -22,7 +22,7 @@ Project-level skills live in `.claude/skills/` so Claude Code can discover them 
 | [Engineering Implementation](../.claude/skills/engineering-implementation/SKILL.md) | Implement small, verified changes |
 | [Bug Investigation](../.claude/skills/bug-investigation/SKILL.md) | Diagnose defects adaptively and verify root-cause fixes |
 | [Engineering Quality](../.claude/skills/engineering-quality/SKILL.md) | Assess production quality and release readiness |
-| [Technical Review](../.claude/skills/technical-review/SKILL.md) | Review requirements and engineering quality independently |
+| [Technical Review](../.claude/skills/technical-review/SKILL.md) | Review requirements and engineering quality independently |\n| [Production Readiness Review](../.claude/skills/production-readiness-review/SKILL.md) | Assess PR/release readiness, blast radius, test adequacy and operational controls |
 | [Technical Writing](../.claude/skills/technical-writing/SKILL.md) | Write and review clear technical content |
 | [Diátaxis Documentation](../.claude/skills/diataxis-documentation/SKILL.md) | Organise docs by reader need |
 | [Architecture Documentation](../.claude/skills/architecture-documentation/SKILL.md) | Document systems, flows, decisions, and deployment |

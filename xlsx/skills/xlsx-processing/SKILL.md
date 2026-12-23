@@ -1,5 +1,5 @@
 ---
-name: xlsx
+name: xlsx-processing
 description: >
   Use when the user needs Excel file manipulation — reading, writing, formulas, charts,
   conditional formatting, data validation, pivot tables, or large file handling.

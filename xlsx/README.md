@@ -4,7 +4,7 @@ One integrated skill for Excel data processing, workbook engineering, report des
 
 ## Entry point
 
-- [Integrated XLSX skill](skills/xlsx/SKILL.md) — the single skill entry point.
+- [Integrated XLSX skill](skills/xlsx-processing/SKILL.md) — the single skill entry point.
 
 ## Structure
 
@@ -12,7 +12,7 @@ One integrated skill for Excel data processing, workbook engineering, report des
 xlsx/
 ├── README.md
 ├── skills/xlsx/SKILL.md
-├── skills/xlsx/references/
+├── skills/xlsx-processing/references/
 ├── templates/
 ├── generators/
 └── examples/
